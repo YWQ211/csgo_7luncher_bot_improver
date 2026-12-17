@@ -1,5 +1,11 @@
 * text=auto
+*.cs text
+*.sp text
+*.inc text
+*.ps1 text eol=crlf
+*.xml text eol=crlf
 *.zip binary
+*.exe binary
 *.smx binary
 *.ico binary
 *.png binary
