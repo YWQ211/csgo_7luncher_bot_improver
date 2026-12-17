@@ -1,0 +1,500 @@
+// CS:GO Bot Improver 0.1 | Classic offline modes | Source 1
+
+Default
+    Skill = 50
+    Aggression = 60
+    ReactionTime = 0.4
+    AttackDelay = 0.3
+    Teamwork = 80
+    AimFocusInitial = 3
+    AimFocusDecay = 0.3
+    AimFocusOffsetScale = 0.2
+    AimFocusInterval = 0.3
+    WeaponPreference = none
+    Cost = 0
+    Difficulty = NORMAL
+    VoicePitch = 100
+    Skin = 0
+    LookAngleMaxAccelNormal = 3000
+    LookAngleStiffnessNormal = 100
+    LookAngleDampingNormal = 20
+    LookAngleMaxAccelAttacking = 3000
+    LookAngleStiffnessAttacking = 1000
+    LookAngleDampingAttacking = 50
+End
+
+Template Entry
+    WeaponPreference = ak47
+    WeaponPreference = m4a1
+    WeaponPreference = mac10
+    WeaponPreference = mp9
+    WeaponPreference = ump45
+End
+
+Template Rifle
+    WeaponPreference = ak47
+    WeaponPreference = m4a1
+    WeaponPreference = galilar
+    WeaponPreference = famas
+    WeaponPreference = mp7
+End
+
+Template Anchor
+    WeaponPreference = m4a1
+    WeaponPreference = ak47
+    WeaponPreference = aug
+    WeaponPreference = sg556
+    WeaponPreference = famas
+    WeaponPreference = galilar
+End
+
+Template Scope
+    WeaponPreference = awp
+    WeaponPreference = ssg08
+    WeaponPreference = ak47
+    WeaponPreference = m4a1
+End
+
+Template Easy
+    Difficulty = EASY
+    Skill = 49
+    ReactionTime = 0.46
+    AttackDelay = 0.34
+    AimFocusInitial = 4.2
+    AimFocusDecay = 0.36
+    AimFocusOffsetScale = 0.28
+    AimFocusInterval = 0.42
+End
+
+Template Normal
+    Difficulty = NORMAL
+    Skill = 69
+    ReactionTime = 0.32
+    AttackDelay = 0.21
+    AimFocusInitial = 2.7
+    AimFocusDecay = 0.28
+    AimFocusOffsetScale = 0.19
+    AimFocusInterval = 0.28
+End
+
+Template Hard
+    Difficulty = HARD
+    Skill = 88
+    ReactionTime = 0.23
+    AttackDelay = 0.1
+    AimFocusInitial = 1.4
+    AimFocusDecay = 0.19
+    AimFocusOffsetScale = 0.1
+    AimFocusInterval = 0.16
+End
+
+Template Expert
+    Difficulty = EXPERT
+    Skill = 98
+    ReactionTime = 0.16
+    AttackDelay = 0.04
+    AimFocusInitial = 0.65
+    AimFocusDecay = 0.12
+    AimFocusOffsetScale = 0.04
+    AimFocusInterval = 0.09
+End
+
+Easy+Entry BIE_Flint
+    Aggression = 92
+    Teamwork = 86
+End
+
+Easy+Entry BIE_Blitz
+    Aggression = 96
+    Teamwork = 82
+End
+
+Easy+Entry BIE_Rook
+    Aggression = 87
+    Teamwork = 92
+End
+
+Easy+Entry BIE_Bolt
+    Aggression = 94
+    Teamwork = 84
+End
+
+Easy+Entry BIE_Nova
+    Aggression = 89
+    Teamwork = 89
+End
+
+Easy+Rifle BIE_Atlas
+    Aggression = 75
+    Teamwork = 96
+End
+
+Easy+Rifle BIE_Sable
+    Aggression = 65
+    Teamwork = 97
+End
+
+Easy+Rifle BIE_Lynx
+    Aggression = 78
+    Teamwork = 92
+End
+
+Easy+Rifle BIE_Kite
+    Aggression = 69
+    Teamwork = 99
+End
+
+Easy+Rifle BIE_Ember
+    Aggression = 81
+    Teamwork = 88
+End
+
+Easy+Rifle BIE_Drift
+    Aggression = 71
+    Teamwork = 95
+End
+
+Easy+Rifle BIE_Quartz
+    Aggression = 73
+    Teamwork = 98
+End
+
+Easy+Rifle BIE_Cobalt
+    Aggression = 62
+    Teamwork = 100
+End
+
+Easy+Rifle BIE_Cedar
+    Aggression = 77
+    Teamwork = 91
+End
+
+Easy+Anchor BIE_Slate
+    Aggression = 48
+    Teamwork = 98
+End
+
+Easy+Anchor BIE_Harbor
+    Aggression = 52
+    Teamwork = 97
+End
+
+Easy+Anchor BIE_Frost
+    Aggression = 42
+    Teamwork = 99
+End
+
+Easy+Anchor BIE_Reef
+    Aggression = 46
+    Teamwork = 100
+End
+
+Easy+Scope BIE_Echo
+    Aggression = 38
+    Teamwork = 94
+End
+
+Easy+Scope BIE_Iris
+    Aggression = 57
+    Teamwork = 92
+End
+
+Normal+Entry BIN_Flint
+    Aggression = 92
+    Teamwork = 86
+End
+
+Normal+Entry BIN_Blitz
+    Aggression = 96
+    Teamwork = 82
+End
+
+Normal+Entry BIN_Rook
+    Aggression = 87
+    Teamwork = 92
+End
+
+Normal+Entry BIN_Bolt
+    Aggression = 94
+    Teamwork = 84
+End
+
+Normal+Entry BIN_Nova
+    Aggression = 89
+    Teamwork = 89
+End
+
+Normal+Rifle BIN_Atlas
+    Aggression = 75
+    Teamwork = 96
+End
+
+Normal+Rifle BIN_Sable
+    Aggression = 65
+    Teamwork = 97
+End
+
+Normal+Rifle BIN_Lynx
+    Aggression = 78
+    Teamwork = 92
+End
+
+Normal+Rifle BIN_Kite
+    Aggression = 69
+    Teamwork = 99
+End
+
+Normal+Rifle BIN_Ember
+    Aggression = 81
+    Teamwork = 88
+End
+
+Normal+Rifle BIN_Drift
+    Aggression = 71
+    Teamwork = 95
+End
+
+Normal+Rifle BIN_Quartz
+    Aggression = 73
+    Teamwork = 98
+End
+
+Normal+Rifle BIN_Cobalt
+    Aggression = 62
+    Teamwork = 100
+End
+
+Normal+Rifle BIN_Cedar
+    Aggression = 77
+    Teamwork = 91
+End
+
+Normal+Anchor BIN_Slate
+    Aggression = 48
+    Teamwork = 98
+End
+
+Normal+Anchor BIN_Harbor
+    Aggression = 52
+    Teamwork = 97
+End
+
+Normal+Anchor BIN_Frost
+    Aggression = 42
+    Teamwork = 99
+End
+
+Normal+Anchor BIN_Reef
+    Aggression = 46
+    Teamwork = 100
+End
+
+Normal+Scope BIN_Echo
+    Aggression = 38
+    Teamwork = 94
+End
+
+Normal+Scope BIN_Iris
+    Aggression = 57
+    Teamwork = 92
+End
+
+Hard+Entry BIH_Flint
+    Aggression = 92
+    Teamwork = 86
+End
+
+Hard+Entry BIH_Blitz
+    Aggression = 96
+    Teamwork = 82
+End
+
+Hard+Entry BIH_Rook
+    Aggression = 87
+    Teamwork = 92
+End
+
+Hard+Entry BIH_Bolt
+    Aggression = 94
+    Teamwork = 84
+End
+
+Hard+Entry BIH_Nova
+    Aggression = 89
+    Teamwork = 89
+End
+
+Hard+Rifle BIH_Atlas
+    Aggression = 75
+    Teamwork = 96
+End
+
+Hard+Rifle BIH_Sable
+    Aggression = 65
+    Teamwork = 97
+End
+
+Hard+Rifle BIH_Lynx
+    Aggression = 78
+    Teamwork = 92
+End
+
+Hard+Rifle BIH_Kite
+    Aggression = 69
+    Teamwork = 99
+End
+
+Hard+Rifle BIH_Ember
+    Aggression = 81
+    Teamwork = 88
+End
+
+Hard+Rifle BIH_Drift
+    Aggression = 71
+    Teamwork = 95
+End
+
+Hard+Rifle BIH_Quartz
+    Aggression = 73
+    Teamwork = 98
+End
+
+Hard+Rifle BIH_Cobalt
+    Aggression = 62
+    Teamwork = 100
+End
+
+Hard+Rifle BIH_Cedar
+    Aggression = 77
+    Teamwork = 91
+End
+
+Hard+Anchor BIH_Slate
+    Aggression = 48
+    Teamwork = 98
+End
+
+Hard+Anchor BIH_Harbor
+    Aggression = 52
+    Teamwork = 97
+End
+
+Hard+Anchor BIH_Frost
+    Aggression = 42
+    Teamwork = 99
+End
+
+Hard+Anchor BIH_Reef
+    Aggression = 46
+    Teamwork = 100
+End
+
+Hard+Scope BIH_Echo
+    Aggression = 38
+    Teamwork = 94
+End
+
+Hard+Scope BIH_Iris
+    Aggression = 57
+    Teamwork = 92
+End
+
+Expert+Entry BIX_Flint
+    Aggression = 92
+    Teamwork = 86
+End
+
+Expert+Entry BIX_Blitz
+    Aggression = 96
+    Teamwork = 82
+End
+
+Expert+Entry BIX_Rook
+    Aggression = 87
+    Teamwork = 92
+End
+
+Expert+Entry BIX_Bolt
+    Aggression = 94
+    Teamwork = 84
+End
+
+Expert+Entry BIX_Nova
+    Aggression = 89
+    Teamwork = 89
+End
+
+Expert+Rifle BIX_Atlas
+    Aggression = 75
+    Teamwork = 96
+End
+
+Expert+Rifle BIX_Sable
+    Aggression = 65
+    Teamwork = 97
+End
+
+Expert+Rifle BIX_Lynx
+    Aggression = 78
+    Teamwork = 92
+End
+
+Expert+Rifle BIX_Kite
+    Aggression = 69
+    Teamwork = 99
+End
+
+Expert+Rifle BIX_Ember
+    Aggression = 81
+    Teamwork = 88
+End
+
+Expert+Rifle BIX_Drift
+    Aggression = 71
+    Teamwork = 95
+End
+
+Expert+Rifle BIX_Quartz
+    Aggression = 73
+    Teamwork = 98
+End
+
+Expert+Rifle BIX_Cobalt
+    Aggression = 62
+    Teamwork = 100
+End
+
+Expert+Rifle BIX_Cedar
+    Aggression = 77
+    Teamwork = 91
+End
+
+Expert+Anchor BIX_Slate
+    Aggression = 48
+    Teamwork = 98
+End
+
+Expert+Anchor BIX_Harbor
+    Aggression = 52
+    Teamwork = 97
+End
+
+Expert+Anchor BIX_Frost
+    Aggression = 42
+    Teamwork = 99
+End
+
+Expert+Anchor BIX_Reef
+    Aggression = 46
+    Teamwork = 100
+End
+
+Expert+Scope BIX_Echo
+    Aggression = 38
+    Teamwork = 94
+End
+
+Expert+Scope BIX_Iris
+    Aggression = 57
+    Teamwork = 92
+End

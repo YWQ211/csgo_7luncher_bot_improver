@@ -1,0 +1,32 @@
+阵容快照参考
+https://winthemajor.com/en/rosters
+https://www.hltv.org/ranking/teams/2023/may/8
+https://www.hltv.org/news/36185/visualized-every-team-at-the-paris-major
+
+旧版队标代码与服务器参数
+https://steamcommunity.com/sharedfiles/filedetails/?id=1109861355
+https://steamcommunity.com/sharedfiles/filedetails/?id=596196926
+https://github.com/smugller/CS-GO-Server-Config/blob/master/bots.cfg
+
+功能参考
+https://github.com/ed0ard/CS2-Bot-Improver
+
+标志用于识别战队，属于相应权利人。图片来源为 HLTV 公开队伍页的静态资源。SVG 按显示尺寸渲染为 PNG。
+navi  https://img-cdn.hltv.org/teamlogo/9iMirAi7ArBLNU8p3kqUTZ.svg?ixlib=java-2.1.0&s=4dd8635be16122656093ae9884675d0c
+cloud9  https://img-cdn.hltv.org/teamlogo/bEgST6XoNV4ZdenRKzCQyl.svg?ixlib=java-2.1.0&s=bd9b10a8dfe7b3640103745687389e3c
+mouz  https://img-cdn.hltv.org/teamlogo/RfR1zmFJ0eP08VmFb6UOu3.png?ixlib=java-2.1.0&s=051cbffad4d1c25468d83abee6f4fe23&w=50
+fnat  https://img-cdn.hltv.org/teamlogo/dLtWEdSV58lIX1amAFggy0.svg?ixlib=java-2.1.0&s=f24d0a7b3ef24ed57184a51d35202b4e
+mngz  https://img-cdn.hltv.org/teamlogo/yJHE9gJeOn-BOc3vKkupqQ.png?invert=true&ixlib=java-2.1.0&s=1e6d9ee1e18a6cd51ef9e59c69ae0b8c&sat=-100&w=50
+ra  https://img-cdn.hltv.org/teamlogo/CH9I3Xh0tW94uEN1BMe9Pu.png?ixlib=java-2.1.0&s=fda7c0e83d4889a4164b99316b8f358f&w=50
+astr  https://img-cdn.hltv.org/teamlogo/9bgXHp-oh1oaXr7F0mTGmd.svg?ixlib=java-2.1.0&s=f567161ab183001be33948b98c4b2067
+fur  https://img-cdn.hltv.org/teamlogo/mvNQc4csFGtxXk5guAh8m1.svg?ixlib=java-2.1.0&s=11e5056829ad5d6c06c5961bbe76d20c
+hero  https://img-cdn.hltv.org/teamlogo/6LVaK1MVX06kO1ChAq22v6.svg?ixlib=java-2.1.0&s=1ad0be7366aab3ef6825996762c3e615
+vita  https://img-cdn.hltv.org/teamlogo/yeXBldn9w8LZCgdElAenPs.png?ixlib=java-2.1.0&s=15eaba0b75250065d20162d2cb05e3e6&w=50
+vp  https://img-cdn.hltv.org/teamlogo/yZ6Bpuui1rW3jocXQ68XgZ.svg?ixlib=java-2.1.0&s=f39be1d3e7baf30a4e7f0b1216720875
+spir  https://img-cdn.hltv.org/teamlogo/ywdn4tmAvXfllLeV2SkkvF.png?ixlib=java-2.1.0&s=9c70c7fbb048348f70f686acd2369c58&w=50
+liq  https://img-cdn.hltv.org/teamlogo/JMeLLbWKCIEJrmfPaqOz4O.svg?ixlib=java-2.1.0&s=c02caf90234d3a3ebac074c84ba1ea62
+g2  https://img-cdn.hltv.org/teamlogo/zFLwAELOD15BjJSDMMNBWQ.png?ixlib=java-2.1.0&s=affb583e6716d8ee904826992255cc4b&w=50
+faze  https://img-cdn.hltv.org/teamlogo/SMhzsxzbkIrgqCOOKGRXlW.svg?ixlib=java-2.1.0&s=e6a9ce0345c7d703e5eaac14307f69aa
+ence  https://img-cdn.hltv.org/teamlogo/-X8NoyWC_1gYqUHvZqcpkc.svg?ixlib=java-2.1.0&s=85bb9daa6f846fa097c5942f2565fdb8
+tyl  https://img-cdn.hltv.org/teamlogo/hMPKtNMDxp07n3lrBEHCuq.svg?ixlib=java-2.1.0&s=6d22fc4af07d0cd9d31fcd7f3023af9a
+fal  https://img-cdn.hltv.org/teamlogo/4eJSkDQINNM6Tbs4WvLzkN.png?ixlib=java-2.1.0&s=d8c857ea47046f61eca695beab0d12ef&w=50

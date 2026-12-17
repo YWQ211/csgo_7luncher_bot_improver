@@ -1,0 +1,38 @@
+# key|team|tag|image|game code|event|roster ordered by in-game template, not real-world position
+navi21|NAVI|NAVI|navi|navi|2021 斯德哥尔摩|s1mple electroNic b1t Perfecto Boombl4
+g223|G2 Esports|G2|g2|g2|2023 巴黎|m0NESY NiKo huNter- jks HooXi
+faze22|FaZe Clan|FaZe|faze|faze|2022 安特卫普|broky rain Twistzz ropz karrigan
+vita23|Vitality|VIT|vita|vita|2023 巴黎|ZywOo dupreeh Spinx Magisk apEX
+astr19|Astralis|AST|astr|astr|2019 柏林|device dupreeh Magisk Xyp9x gla1ve
+tyl23|TYLOO|TYLOO|tyl|tyl|2023 五月|DANK1NG Attacker aristo Freeman Summer
+ra23|Rare Atom|RA|ra|biratm|2023 五月|kaze JamYoung Mercury Moseyuh advent
+c918|Cloud9|C9|cloud9|c9|2018 波士顿|Skadoodle Stewie2K autimatic RUSH tarik
+liq19|Team Liquid|TL|liq|liq|2019 柏林|nitr0 Stewie2K EliGE NAF Twistzz
+hero23|HEROIC|HERO|hero|hero|2023 巴黎|cadiaN TeSeS stavn sjuush jabbi
+spir22|Team Spirit|Spirit|spir|spir|2022 里约|w0nderful Patsi magixx S1ren chopper
+mouz22|MOUZ|MOUZ|mouz|mouz|2022 里约|torzsi xertioN frozen JDC dexter
+fur22|FURIA|FURIA|fur|furi|2022 里约|saffee KSCERATO yuurih drop arT
+ence19|ENCE|ENCE|ence|ence|2019 卡托维兹|allu Aerial sergej xseveN Aleksib
+fnat22|Fnatic|FNC|fnat|fntc|2022 里约|nicoodoz roeJ FASHR KRIMZ mezii
+vp21|Virtus.pro|VP|vp|vp|2021 斯德哥尔摩|Jame YEKINDAR FL1T buster qikert
+navi23|NAVI|NAVI|navi|navi|2023 巴黎|s1mple electroNic b1t Perfecto npl
+liq23|Team Liquid|TL|liq|liq|2023 巴黎|oSee YEKINDAR EliGE NAF nitr0
+g224|G2 Esports|G2|g2|g2|2024 上海|m0NESY NiKo malbsMd huNter- Snax
+spir24|Team Spirit|Spirit|spir|spir|2024 上海|sh1ro donk zont1x magixx chopper
+navi24|NAVI|NAVI|navi|navi|2024 哥本哈根|w0nderful jL iM b1t Aleksib
+faze24|FaZe Clan|FaZe|faze|faze|2024 上海|broky rain frozen ropz karrigan
+vita24|Vitality|VIT|vita|vita|2024 上海|ZywOo flameZ Spinx mezii apEX
+mouz24|MOUZ|MOUZ|mouz|mouz|2024 上海|torzsi xertioN Jimpphat Brollan siuhy
+liq24|Team Liquid|TL|liq|liq|2024 上海|ultimate Twistzz YEKINDAR jks NAF
+mngz24|The MongolZ|MGLZ|mngz|mngz|2024 上海|910 Techno4K Senzu mzinho bLitz
+hero24|HEROIC|HERO|hero|hero|2024 上海|degster TeSeS NertZ sjuush kyxsan
+cloud924|Cloud9|C9|cloud9|c9|2024 哥本哈根|HObbit electroNic Ax1Le Perfecto Boombl4
+vita25|Vitality|VIT|vita|vita|2025 奥斯汀|ZywOo flameZ ropz mezii apEX
+faze25|FaZe Clan|FaZe|faze|faze|2025 奥斯汀|s1mple rain EliGE frozen karrigan
+fur25|FURIA|FURIA|fur|furi|2025 奥斯汀|molodoy YEKINDAR yuurih KSCERATO FalleN
+mouz25|MOUZ|MOUZ|mouz|mouz|2025 奥斯汀|torzsi xertioN Spinx Jimpphat Brollan
+navi25|NAVI|NAVI|navi|navi|2025 布达佩斯|w0nderful iM b1t makazze Aleksib
+fal25|Falcons|FAL|fal|bifal|2025 布达佩斯|m0NESY NiKo kyousuke TeSeS kyxsan
+g226|G2 Esports|G2|g2|g2|2026 科隆|SunPayus HeavyGod MATYS NertZ huNter-
+fal26|Falcons|FAL|fal|bifal|2026 科隆|m0NESY NiKo kyousuke TeSeS karrigan
+spir26|Team Spirit|Spirit|spir|spir|2026 科隆|sh1ro donk zont1x tN1R magixx

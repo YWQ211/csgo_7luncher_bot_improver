@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<Match xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Left>tyl23</Left>
+  <Right>ra23</Right>
+  <Map>de_inferno</Map>
+  <Root />
+  <Side>0</Side>
+  <Slot>1</Slot>
+  <Level>1</Level>
+  <Rounds>30</Rounds>
+  <Freeze>25</Freeze>
+  <BuyTime>45</BuyTime>
+  <Overlay>1</Overlay>
+  <Watch>false</Watch>
+  <NoBorder>true</NoBorder>
+  <Nades>true</Nades>
+  <Overtime>true</Overtime>
+  <Enhance>false</Enhance>
+  <ViaLauncher>true</ViaLauncher>
+  <MenuFirst>false</MenuFirst>
+  <Edits />
+</Match>

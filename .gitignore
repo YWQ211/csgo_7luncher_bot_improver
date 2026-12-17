@@ -1,0 +1,18 @@
+# Local builds and settings
+/Panel.exe
+/Source/TestPanel.exe
+Panel.settings.xml
+*.pdb
+*.user
+.vs/
+obj/
+bin/
+
+# Local game and launcher data
+BI-Panel-Backup*/
+BI-Framework-*/
+7lcfg_cs2.ini
+rev.ini
+*.log
+*.bak
+*.tmp

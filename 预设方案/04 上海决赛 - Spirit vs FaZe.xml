@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<Match xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Left>spir24</Left>
+  <Right>faze24</Right>
+  <Map>de_nuke</Map>
+  <Root />
+  <Side>0</Side>
+  <Slot>0</Slot>
+  <Level>3</Level>
+  <Rounds>24</Rounds>
+  <Freeze>25</Freeze>
+  <BuyTime>45</BuyTime>
+  <Overlay>1</Overlay>
+  <Watch>true</Watch>
+  <NoBorder>true</NoBorder>
+  <Nades>true</Nades>
+  <Overtime>true</Overtime>
+  <Enhance>false</Enhance>
+  <ViaLauncher>true</ViaLauncher>
+  <MenuFirst>false</MenuFirst>
+  <Edits />
+</Match>
