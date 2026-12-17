@@ -1,0 +1,2 @@
+# csgo_7luncher_bot_improver
+在7luncher版本下对bot的强化
